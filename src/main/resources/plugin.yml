@@ -1,0 +1,29 @@
+name: StrikePractice
+version: 3.12.1
+main: ga.strikepractice.StrikePractice
+api-version: '1.21'
+softdepend: [PlaceholderAPI, FastAsyncWorldEdit, WorldGuard, Essentials, LuckPerms]
+
+commands:
+  strikepractice:
+    aliases: [sprac]
+    description: Main StrikePractice admin command
+    usage: /sprac <setlobby|reload>
+  duel:
+    aliases: [1v1]
+    description: Challenge a player to a duel
+    usage: /duel <player> [kit]
+  accept:
+    description: Accept a duel request
+    usage: /accept [player]
+  queue:
+    aliases: [unranked, ranked]
+    description: Join or leave a practice queue
+    usage: /queue <kit> [ranked|unranked]
+  arena:
+    description: Manage practice arenas
+    usage: /arena <create|setloc1|setloc2|setbuild> <name> [true|false]
+  battlekit:
+    aliases: [kit]
+    description: Manage practice kits
+    usage: /battlekit <create|setinv|setelo|setbuild> <name> [true|false]
